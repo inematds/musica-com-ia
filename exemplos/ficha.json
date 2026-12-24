@@ -1,0 +1,19 @@
+{
+  "versao": 1,
+  "demonstrativo": true,
+  "titulo": "Exemplo fictício — não distribuir",
+  "artista": "Artista fictício",
+  "creditos": "Preencher compositores, intérpretes e produtores reais",
+  "idioma": "pt",
+  "explicito": false,
+  "wav": "minha-faixa.wav",
+  "duracao_s": 180,
+  "ia": {"nivel": "assistida", "descricao": "Exemplo: assistência editorial declarada pelo responsável", "componentes": ["texto editorial"]},
+  "procedencia": {"origem": "propria", "insumos": "Descrever gravações, letras, vozes e amostras", "evidencias": ["documentos/procedencia.txt"]},
+  "licenca": {"servico": "Suno", "plano_criacao": "Pro", "plano_download": "Pro", "criacao": "2026-12-20", "download": "2026-12-21", "uso": "comercial", "evidencias": ["documentos/licenca.txt"]},
+  "destinos": {
+    "spotify": {"distribuidora": "A confirmar", "registro_ia": "A confirmar no fluxo da distribuidora"},
+    "youtube_studio": {"declaracao_ia": "A revisar conforme foco e conteúdo do vídeo"},
+    "distrokid": {"direitos": "A revisar", "sem_imitacao": "A revisar", "sem_spam": "A revisar"}
+  }
+}
