@@ -18,6 +18,13 @@ Permite comprobar localmente una ficha JSON y la estructura del archivo WAV PCM 
 
 «Lee README, PLAYBOOK y checar.py. Ejecuta las pruebas locales. Revisa mi ficha como texto, señala qué falta y distingue los hechos declarados de las evidencias verificadas. No generes, modifiques ni reproduzcas audio, ni toques música. No conectes servicios, uses APIs ni publiques. No saques conclusiones sobre los derechos».
 
+## Cuánto cuesta
+
+La guía y el kit son gratis, y el verificador corre en tu computadora sin gastar IA. Solo pagas la herramienta de música, el chat de IA o la distribuidora que elijas. En Suno, el uso comercial requiere descargar con un plan de pago. Revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Si quieres, la IA de tu suscripción lee la ficha y te señala lo que falta. Crear o editar la pista en el sitio de música gasta el límite de tu cuenta allí.
+- **⚙️ Programa, sin IA:** El verificador revisa la ficha, los documentos y el archivo WAV en tu computadora. Solo necesitas Python, sin internet y sin clave.
+
 ## Qué incluye el kit
 
 La CLI, el playbook y la tabla de políticas están en portugués.

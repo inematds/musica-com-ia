@@ -18,6 +18,13 @@ Conferir localmente uma ficha JSON e a estrutura do WAV PCM fornecido por você.
 
 “Leia README, PLAYBOOK e checar.py. Execute os testes locais. Revise minha ficha como texto, indique lacunas e separe fatos declarados de evidências verificadas. Não gere, toque, modifique ou reproduza áudio; não conecte serviços, use APIs ou publique. Não conclua direitos.”
 
+## Quanto custa
+
+O guia e o kit são grátis, e o checador roda no seu computador sem gastar IA. Você só paga a ferramenta de música, o chat de IA ou a distribuidora que escolher. No Suno, o uso comercial pede download em plano pago. Confira o preço no site oficial.
+
+- **🧠 IA:** Se você quiser, a IA da sua assinatura lê a ficha e aponta lacunas. Criar ou editar a faixa no site de música gasta o limite da sua conta lá.
+- **⚙️ Programa, sem IA:** O checador confere a ficha, os documentos e o arquivo WAV no seu computador. Só precisa de Python, sem internet e sem chave.
+
 ## O que vem no kit
 
 - `checar.py`: CLI em português, somente leitura.

@@ -18,6 +18,13 @@ Check a JSON manifest and the structure of a PCM WAV file you provide, all local
 
 “Read README, PLAYBOOK, and checar.py. Run the local tests. Review my manifest as text, flag gaps, and distinguish declared facts from verified evidence. Do not generate, play, modify, or reproduce audio. Do not connect to services, use APIs, or publish. Do not make determinations about rights.”
 
+## How much it costs
+
+The guide and the kit are free, and the checker runs on your computer without using any AI. You only pay for the music tool, AI chat, or distributor you choose. On Suno, commercial use requires downloading on a paid plan. Check the price on the official website.
+
+- **🧠 AI:** If you want, the AI in your subscription can read the form and point out gaps. Creating or editing the track on the music site uses up your account's limit there.
+- **⚙️ Software, no AI:** The checker reviews the form, the supporting documents, and the WAV file on your computer. All you need is Python, with no internet and no key.
+
 ## What's in the kit
 
 - `checar.py` — read-only CLI in Portuguese.
