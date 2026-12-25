@@ -4,7 +4,9 @@
 
 ![Do Assobio ao Lançamento](guia/assets/banner-es.jpg)
 
-[Guía](https://inematds.github.io/musica-com-ia/guia/es/) · 🎬 Video en preparación.
+[Guía](https://inematds.github.io/musica-com-ia/guia/es/)
+
+🎬 Video (en portugués): https://www.youtube.com/watch?v=M9lFX5_Y_hk
 
 Ya hiciste la pista. ¿Qué documentos y declaraciones te faltan?
 

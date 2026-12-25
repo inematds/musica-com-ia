@@ -4,7 +4,9 @@
 
 ![Do Assobio ao Lançamento](guia/assets/banner.jpg)
 
-[Guia](https://inematds.github.io/musica-com-ia/guia/) · 🎬 Vídeo: em preparação.
+[Guia](https://inematds.github.io/musica-com-ia/guia/)
+
+🎬 Vídeo: https://www.youtube.com/watch?v=M9lFX5_Y_hk
 
 Você fez a faixa. Quais documentos e declarações ainda faltam?
 

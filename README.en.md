@@ -4,7 +4,9 @@
 
 ![Do Assobio ao Lançamento](guia/assets/banner-en.jpg)
 
-[Guide](https://inematds.github.io/musica-com-ia/guia/en/) · 🎬 Video: in preparation.
+[Guide](https://inematds.github.io/musica-com-ia/guia/en/)
+
+🎬 Video (in Portuguese): https://www.youtube.com/watch?v=M9lFX5_Y_hk
 
 You made the track. Which documents and disclosures are still missing?
 
